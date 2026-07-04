@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "iterm_status": {
+      "type": "stdio",
+      "command": "${HOME}/.local/bin/run-mcp",
+      "args": ["node", "${HOME}/.local/share/mcp/status-server.js"],
+      "cwd": "${HOME}/.local/share/mcp"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "agent-plugins",
+  "owner": {
+    "name": "Tom Dale"
+  },
+  "plugins": [
+    {
+      "name": "benchmark",
+      "source": "./universal/benchmark",
+      "description": "Create, run, and optimize software benchmarks with accurate, reproducible measurements and autonomous performance optimization"
+    },
+    {
+      "name": "tasks",
+      "source": "./claude/tasks",
+      "description": "Manage tasks using markdown checkboxes in .agent/tasks.md"
+    },
+    {
+      "name": "iterm-status",
+      "source": "./claude/iterm-status",
+      "description": "Updates iTerm2 status bar via MCP tool calls as Claude works"
+    }
+  ]
+}
